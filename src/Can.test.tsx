@@ -1,13 +1,13 @@
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { Can } from './Can';
-import { PermissionProvider } from './PermissionsProvider';
+import { PermissionsProvider } from './PermissionsProvider';
 import type { ReactNode } from 'react';
 
 //Wraps the component under test in a PermissionsProvider with the given permissions.
 function renderWithPermissions(permissions: string[], ui: ReactNode) {
   return render(
-    <PermissionProvider permissions={permissions}>{ui}</PermissionProvider>,
+    <PermissionsProvider permissions={permissions}>{ui}</PermissionsProvider>,
   );
 }
 

@@ -1,7 +1,7 @@
 import { renderHook } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import type { ReactNode } from 'react';
-import { PermissionProvider } from './PermissionsProvider';
+import { PermissionsProvider } from './PermissionsProvider';
 import { usePermission } from './usePermission';
 
 // Creates a wrapper component that provides permissions to the hook under test.
@@ -10,9 +10,9 @@ import { usePermission } from './usePermission';
 function makeWrapper(permissions: string[]) {
   return function Wrapper({ children }: { children: ReactNode }) {
     return (
-      <PermissionProvider permissions={permissions}>
+      <PermissionsProvider permissions={permissions}>
         {children}
-      </PermissionProvider>
+      </PermissionsProvider>
     );
   };
 }

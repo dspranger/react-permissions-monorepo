@@ -6,7 +6,7 @@ type PermissionsProviderProps = {
   children: ReactNode;
 };
 
-export function PermissionProvider({
+export function PermissionsProvider({
   permissions,
   children,
 }: PermissionsProviderProps) {
