@@ -11,4 +11,6 @@ export default defineConfig({
   clean: true,
   // Don't bundle React, consumers provide their own via peerDependencies
   external: ['react'],
+  // Use the build-specific tsconfig so test files are excluded from declarations
+  tsconfig: 'tsconfig.build.json',
 });
