@@ -53,4 +53,22 @@ describe('usePermission', () => {
       return renderHook(() => usePermission('post:edit'));
     }).toThrow('usePermission must be used within a PermissionsProvider');
   });
+
+  it('returns true when action is in the list and resource condition returns true', () => {
+    const post = { authorId: 'user-1' };
+    const { result } = renderHook(
+      () => usePermission('post:edit', post, (p) => p.authorId === 'user-1'),
+      { wrapper: makeWrapper(['post:edit']) },
+    );
+    expect(result.current).toBe(true);
+  });
+
+  it('returns false when action is in the list but resource condition returns false', () => {
+    const post = { authorId: 'user-2' };
+    const { result } = renderHook(
+      () => usePermission('post:edit', post, (p) => p.authorId === 'user-1'),
+      { wrapper: makeWrapper(['post:edit']) },
+    );
+    expect(result.current).toBe(false);
+  });
 });
