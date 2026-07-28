@@ -1,7 +1,7 @@
 {
   "name": "@dspranger/react-permissions",
   "author": "dspranger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Action-based permission checking for React",
   "keywords": [
     "typescript",
