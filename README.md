@@ -1,6 +1,6 @@
 # react-permissions
 
-Monorepo for `@dspranger/react-permissions`. Action-based permission checking for React.
+Action-based permission checking for React.
 
 ## Packages
 
