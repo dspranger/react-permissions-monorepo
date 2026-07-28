@@ -1,5 +1,6 @@
 {
   "name": "react-permissions-monorepo",
+  "type": "module",
   "private": true,
   "workspaces": [
     "packages/*",
