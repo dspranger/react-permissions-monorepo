@@ -1,7 +1,10 @@
 # IDE specific
 /.idea
 
-node_modules
+## IDE backup files
+*~
 
 # Build output
 dist
+
+node_modules
