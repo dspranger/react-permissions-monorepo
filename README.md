@@ -4,9 +4,9 @@ Monorepo for `@dspranger/react-permissions`. Action-based permission checking fo
 
 ## Packages
 
-| Package | Description |
-|---------|-------------|
-| [`packages/react-permissions`](packages/react-permissions) | The published npm package — see its [README](packages/react-permissions/README.md) for API docs |
+| Package | Description                                                              |
+|---------|--------------------------------------------------------------------------|
+| [`packages/react-permissions`](packages/react-permissions) | Base Package [README](packages/react-permissions/README.md) for API docs |
 
 ## Development
 
