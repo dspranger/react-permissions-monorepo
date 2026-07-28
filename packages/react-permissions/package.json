@@ -12,6 +12,11 @@
     "permission",
     "authorization"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dspranger/react-permissions-monorepo.git",
+    "directory": "packages/react-permissions"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
