@@ -1,0 +1,47 @@
+{
+  "name": "@dspranger/react-permissions",
+  "author": "dspranger",
+  "version": "0.1.0",
+  "description": "Action-based permission checking for React",
+  "keywords": [
+    "typescript",
+    "react",
+    "reactjs",
+    "hooks",
+    "permissions",
+    "permission",
+    "authorization"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/react": "^16.3.2",
+    "@types/react": "^19.2.17",
+    "jsdom": "^29.1.1",
+    "react": "*",
+    "react-dom": "^19.2.8",
+    "tsup": "^8.5.1",
+    "vitest": "^4.1.10"
+  },
+  "peerDependencies": {
+    "react": "^19.2.8"
+  }
+}
