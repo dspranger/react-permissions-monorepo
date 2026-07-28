@@ -23,5 +23,3 @@ jobs:
 
       - run: npm publish --access public --provenance
         working-directory: packages/react-permissions
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
